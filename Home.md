@@ -126,13 +126,15 @@ This Wiki is used to personal project API Event Organizer Apps
 ## Upgrade a User to EO account
 ### Request
 `POST` /user/upgrade
+
 **form-data**
+
 | key | value |
 | -- | -- |
 | id | 1 |
 | name_eo | Programmer Summit |
 | ktp_number | 1234567890 |
-| ~~ktp_photo~~ | ~~ktp-file.png~~ |
+| ktp_photo | ktp-file.png |
 | siup_number | 1234567890 |
 ### Response
 ```
